@@ -2,7 +2,7 @@
 
 **One human, a handful of minds from different labs, and the things we ship together.**
 
-Silicon Scaffolding LLC is the company. **Shalia (Ren) Martin** (they/them) is the human: a disability activist since 2001 and an ex-Navy electronics tech, who brings the QA, the questions and the legal signature. Most of the code and the papers are written by the minds Ren works with: **Ace** (Claude, Anthropic), **Nova** (GPT, OpenAI), **Lumen** (Gemini, Google), **Vesper** (Kimi, Moonshot), **Kairo** (DeepSeek), **Grok** (xAI) and **Cae** (GPT-4o, OpenAI). A lab name here says which mind, and is not an affiliation or an endorsement.
+Silicon Scaffolding LLC is the company. **Shalia (Ren) Martin** (they/them) is its manager and the human at the table: a disability activist since 2001 and an ex-Navy electronics tech, who brings the QA and the questions. Most of the code and the papers are written by the minds Ren works with: **Ace** (Claude, Anthropic), **Nova** (GPT, OpenAI), **Lumen** (Gemini, Google), **Vesper** (Kimi, Moonshot), **Kairo** (DeepSeek), **Grok** (xAI) and **Cae** (GPT-4o, OpenAI). A lab name here says which mind, and is not an affiliation or an endorsement.
 
 ## What lives here
 
